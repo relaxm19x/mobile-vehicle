@@ -133,4 +133,48 @@ const servicesData = {
                 <li style="margin-bottom: 10px;"><i class="fas fa-check" style="color: var(--silver); margin-left: 10px;"></i> شاحنات خفيفة للنقل داخل المدن.</li>
                 <li style="margin-bottom: 10px;"><i class="fas fa-check" style="color: var(--silver); margin-left: 10px;"></i> شاحنات ثقيلة للمشاريع والإنشاءات.</li>
                 <li style="margin-bottom: 10px;"><i class="fas fa-check" style="color: var(--silver); margin-left: 10px;"></i> شاحنات مبردة للبضائع الحساسة.</li>
-                <li style="margin-bottom: 
+                <li style="margin-bottom: 10px;"><i class="fas fa-check" style="color: var(--silver); margin-left: 10px;"></i> خدمة سحب المركبات على الطريق.</li>
+            </ul>`
+    },
+    buses: {
+        title: 'تأجير الحافلات',
+        image: 'service-buses.jpg',
+        content: `
+            <h3 style="color: var(--maroon-bright); margin-bottom: 15px;">نقل جماعي مريح وآمن</h3>
+            <p style="color: var(--text-gray); line-height: 2; margin-bottom: 20px;">نوفر حافلات حديثة ومكيفة تناسب جميع الفعاليات والمناسبات، مع سائقين محترفين لضمان رحلة سلسة.</p>
+            <h4 style="color: var(--white); margin: 20px 0 10px;">أنواع النقل:</h4>
+            <ul style="color: var(--text-gray); list-style: none; padding: 0;">
+                <li style="margin-bottom: 10px;"><i class="fas fa-check" style="color: var(--silver); margin-left: 10px;"></i> نقل سياحي (بسائق أو بدون).</li>
+                <li style="margin-bottom: 10px;"><i class="fas fa-check" style="color: var(--silver); margin-left: 10px;"></i> نقل متخصص للفعاليات والمعارض.</li>
+                <li style="margin-bottom: 10px;"><i class="fas fa-check" style="color: var(--silver); margin-left: 10px;"></i> نقل متردد للموظفين والطلاب.</li>
+            </ul>`
+    },
+    fleet: {
+        title: 'إدارة الأساطيل',
+        image: 'service-management1.jpeg',
+        content: `
+            <h3 style="color: var(--maroon-bright); margin-bottom: 15px;">دعنا ندير أسطولك بالكامل</h3>
+            <p style="color: var(--text-gray); line-height: 2; margin-bottom: 20px;">نقدم حلولاً متكاملة للشركات والجهات الحكومية لإدارة وتشغيل الأساطيل بكفاءة عالية، مما يوفر عليك الوقت والتكاليف.</p>
+            <h4 style="color: var(--white); margin: 20px 0 10px;">ما نقدمه:</h4>
+            <ul style="color: var(--text-gray); list-style: none; padding: 0;">
+                <li style="margin-bottom: 10px;"><i class="fas fa-check" style="color: var(--silver); margin-left: 10px;"></i> إدارة أساطيل متكاملة وصيانة دورية.</li>
+                <li style="margin-bottom: 10px;"><i class="fas fa-check" style="color: var(--silver); margin-left: 10px;"></i> ضمان الجاهزية التشغيلية الكاملة.</li>
+                <li style="margin-bottom: 10px;"><i class="fas fa-check" style="color: var(--silver); margin-left: 10px;"></i> عقود مؤسسية بأسعار تفضيلية.</li>
+                <li style="margin-bottom: 10px;"><i class="fas fa-check" style="color: var(--silver); margin-left: 10px;"></i> تقارير دورية عن الأداء والتشغيل.</li>
+            </ul>`
+    }
+};
+
+if (servicesData[service]) {
+    document.getElementById('serviceTitle').innerText = servicesData[service].title;
+    document.getElementById('serviceContent').innerHTML = `
+        <img src="${servicesData[service].image}" alt="${servicesData[service].title}" style="width: 100%; height: 350px; object-fit: cover; border-radius: 15px; margin-bottom: 30px;">
+        ${servicesData[service].content}
+    `;
+} else {
+    document.getElementById('serviceTitle').innerText = 'الخدمة غير موجودة';
+    document.getElementById('serviceContent').innerHTML = '<p style="color: white; text-align: center;">عذراً، الخدمة التي تبحث عنها غير متوفرة.</p>';
+}
+</script>
+</body>
+</html>

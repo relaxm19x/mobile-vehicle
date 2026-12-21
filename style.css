@@ -19,7 +19,7 @@ body { background-color: var(--navy-dark); color: var(--white); line-height: 1.8
 header { position: fixed; width: 100%; top: 0; z-index: 1000; padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; transition: all 0.4s ease; background: transparent; }
 header.scrolled { padding: 10px 5%; background: rgba(54, 74, 130, 0.95); backdrop-filter: blur(20px); box-shadow: 0 5px 30px rgba(0, 0, 0, 0.5); border-bottom: 1px solid rgba(82, 11, 27, 0.4); }
 .logo { display: flex; align-items: center; gap: 15px; }
-.logo-img { height: 65px; width: auto; object-fit: contain; transition: height 0.4s ease; background: white; padding: 5px 10px; border-radius: 8px; }
+.logo-img { height: 65px; width: auto; object-fit: contain; transition: height 0.4s ease; background: transparent; padding: 0; border-radius: 0; }
 header.scrolled .logo-img { height: 50px; }
 
 nav ul { list-style: none; display: flex; gap: 22px; }
@@ -180,7 +180,7 @@ nav ul li a:hover, nav ul li a.active { color: var(--silver); }
 footer { background: linear-gradient(180deg, var(--navy-dark) 0%, #2a3a68 100%); color: var(--white); padding: 80px 5% 30px; border-top: 1px solid rgba(82, 11, 27, 0.4); position: relative; }
 footer::before { content: ''; position: absolute; top: 0; right: 0; width: 100%; height: 2px; background: linear-gradient(90deg, transparent, var(--maroon), var(--silver), var(--maroon), transparent); }
 .footer-content { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 50px; max-width: 1400px; margin: 0 auto 50px; }
-.footer-brand img { height: 70px; margin-bottom: 20px; background: white; padding: 5px 10px; border-radius: 8px; }
+.footer-brand img { height: 70px; margin-bottom: 20px; background: transparent; padding: 0; border-radius: 0; }
 .footer-brand p { color: var(--text-gray); line-height: 2; margin-bottom: 20px; }
 .social-links { display: flex; gap: 12px; }
 .social-links a { width: 45px; height: 45px; border-radius: 12px; background: var(--glass); border: 1px solid var(--glass-border); display: flex; align-items: center; justify-content: center; color: var(--white); text-decoration: none; transition: all 0.4s ease; font-size: 18px; }

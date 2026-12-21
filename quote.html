@@ -13,7 +13,7 @@
 <div class="progress-bar" id="progressBar"></div>
 
 <header id="mainHeader">
-    <div class="logo"><a href="index.html"><img src="logo.jpeg" alt="شعار" class="logo-img"></a></div>
+    <div class="logo"><a href="index.html"><img src="logo.png" alt="شعار" class="logo-img"></a></div>
     <nav>
         <ul>
             <li><a href="index.html">الرئيسية</a></li>
@@ -90,7 +90,7 @@
 <footer>
     <div class="footer-content">
         <div class="footer-brand">
-            <img src="logo.jpeg" alt="شعار">
+            <img src="logo.png" alt="شعار">
             <p>شركة سعودية متخصصة في الخدمات اللوجستية، نعمل على تلبية احتياجات الأفراد والشركات عبر أسطول متنوع وخدمات مرنة.</p>
             <div class="social-links">
                 <a href="https://x.com/Mobilevehiclesa" target="_blank"><i class="fab fa-x-twitter"></i></a>
@@ -119,7 +119,7 @@
         </div>
         <div class="footer-col contact-info">
             <h3>تواصل معنا</h3>
-            <p><i class="fas fa-phone-alt"></i> <a href="tel:+920016173">+920016173</a></p>
+            <p><i class="fas fa-phone-alt"></i> <a href="tel:920020473">9200 20473</a></p>
             <p><i class="fas fa-envelope"></i> <a href="mailto:Info@mobilevehicle.sa">Info@mobilevehicle.sa</a></p>
             <p><i class="fas fa-globe"></i> <a href="https://MOBILEVEHICLE.COM" target="_blank">MOBILEVEHICLE.COM</a></p>
         </div>
@@ -144,7 +144,6 @@ window.addEventListener('scroll', () => {
 });
 backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
-// إرسال الواتساب
 document.getElementById('sendWhatsapp').addEventListener('click', function() {
     const name = document.getElementById('name').value;
     const phone = document.getElementById('phone').value;
@@ -158,7 +157,6 @@ document.getElementById('sendWhatsapp').addEventListener('click', function() {
     window.open(`https://wa.me/966114789691?text=${encodeURIComponent(message)}`, '_blank');
 });
 
-// إرسال البريد الإلكتروني (فتح Gmail في المتصفح مباشرة)
 document.getElementById('sendEmail').addEventListener('click', function() {
     const name = document.getElementById('name').value;
     const phone = document.getElementById('phone').value;
